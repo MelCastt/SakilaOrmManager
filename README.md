@@ -1,7 +1,6 @@
 # Sakila ORM Data Manager
 
-```
-mermaid
+```mermaid
 classDiagram
 class DatabaseConnection {
 -String URL
@@ -39,6 +38,6 @@ class DataContext {
     DataContext --> ActorData
     DataContext --> FilmData
     ActorData --> DatabaseConnection
-    FilmData --> DatabaseConnection
+    FilmData --> DatabaseConnection```
     
     
